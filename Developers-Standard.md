@@ -1,6 +1,6 @@
 [Home Page](https://github.com/Astro-Monkeys/caitlyn/wiki)
 
-[Contribution Rules]()
+[Contribution Best Practices](https://github.com/Astro-Monkeys/caitlyn/wiki/Contribution-Best-Practices)
 
 This page is for anyone contributing to Caitlyn or forking the repository. 
 
