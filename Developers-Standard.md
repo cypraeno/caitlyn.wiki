@@ -4,6 +4,12 @@
 
 This page is for anyone contributing to Caitlyn or forking the repository. 
 
+## Setting up Docker Development
+We currently use Docker to provide portable build environments. You can pull the latest image to test by using:
+`docker pull connortbot/caitlyn-mcrt:latest`
+
+Images are updated on new branches and major commits. They are all tested before uploading, so they should be stable. If they are not, let a contributor know. A list of the images on the repo can be found [here](https://hub.docker.com/repository/docker/connortbot/caitlyn-mcrt/general).
+
 ## [DEPRECATED] Setting up Local Development and Build Environment
 NOTE: THE BELOW INSTRUUCTIONS WERE LAST UPDATED MAY 8TH, 2023. Caitlyn currently is being developed on Docker through Linux imaging. The following instructions are inconsistent, and are only if you really want to compile locally.
 
