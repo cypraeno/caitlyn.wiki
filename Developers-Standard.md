@@ -36,11 +36,3 @@ For 64-bit architecture: `pacman -S mingw-w64-x86_64-toolchain`
 For 32-bit architecture: `pacman -S mingw-w64-i686-toolchain`
 This will install the MinGW compiler.
 Finally, run `pacman -S base-devel git` to get the other build tools.
-
-
-## Push Excludes
-Do NOT push:
-- Image outputs of the renderer
-- VSCode setting files.
-- `/build`
-- Copies of the executable
