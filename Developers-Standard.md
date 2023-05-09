@@ -1,19 +1,14 @@
 [Home Page](https://github.com/Astro-Monkeys/caitlyn/wiki)
 
+[Contribution Rules]()
 
 This page is for anyone contributing to Caitlyn or forking the repository. 
 
-Sections:
-- Setting up Development and Build Environment
-- Push Excludes
+## [DEPRECATED] Setting up Local Development and Build Environment
+NOTE: THE BELOW INSTRUUCTIONS WERE LAST UPDATED MAY 8TH, 2023. Caitlyn currently is being developed on Docker through Linux imaging. The following instructions are inconsistent, and are only if you really want to compile locally.
 
-## Setting up Development and Build Environment
 Caitlyn uses CMake to build execs and `vcpkg` to manage dependencies. The CMake files and vcpkg manifests are included in the repository, so you simply have to pull.
 For most installations, or if you've already configured the standard compilers (e.g gcc, gc++) on your machine, you can simply follow the steps below. Please ensure that you are using the **latest versions of CMake, vcpkg, MSYS2, MinGW, etc.**.
-
-If you are on MacOS, you probably have compilers natively installed. If you have Linux, some of these instructions may not be applicable, as we do not have any active developers using Linux as their main OS. Thus, if you have any information for the wiki, please contact a contributor.
-
-The following instructions, however, are for all platforms.
 
 #### Creating makefiles
 **IMPORTANT NOTE:** Please install the following versions:
@@ -26,6 +21,7 @@ When in doubt, just install the latest versions ;)
 2. Install [vcpkg](https://vcpkg.io/en/getting-started.html) by following steps 1-2. Then, run `vcpkg integrate install` (might need to be `./vcpkg` instead) and keep note of the system path. 
 You will get an output like `-DCMAKE_TOOLCHAIN_FILE=[path to vcpkg]/scripts/buildsystems/vcpkg.cmake`. Copy down the `[path to vcpkg]`.
 3. Two files have already been included for a very easy setup: `ENV_UNIX.sh` and `ENV_WIN.bat`, for Mac/Linux and Windows respectively. Ensure that you have run permissions, and from *within the cloned repository* run the script after replacing the path with your own from step 2.
+ATTENTION: AS OF MAY 8TH, THESE  NO LONGER EXIST.
 
 If everything goes accordingly, you should have the necessary build files and makefile. You can run `make`, `mingw32-make`, or whatever `make` that you are using. If you do not, there may be other problems with what you have installed, and that's okay!
 
