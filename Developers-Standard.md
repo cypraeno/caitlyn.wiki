@@ -1,9 +1,17 @@
-[Home Page](https://github.com/Astro-Monkeys/caitlyn/wiki)
+### [Home Page](https://github.com/Astro-Monkeys/caitlyn/wiki)
 
-[Contribution Best Practices](https://github.com/Astro-Monkeys/caitlyn/wiki/Contribution-Best-Practices)
+### [Contribution Best Practices](https://github.com/Astro-Monkeys/caitlyn/wiki/Contribution-Best-Practices)
 
-This page is for anyone contributing to Caitlyn or forking the repository. 
+# Welcome!
+Welcome to the Developer's Standard page for the Caitlyn Renderer. Here, we placed all information you would need to get started on development. 
 
+**If you are a new developer,** go ahead and read the section below titled 'Getting Started'.
+
+**If you are an existing developer,** you can check the below sections about docker development and local building. Furthermore, consult the linked page titled 'Contribution Best Practices'.
+
+# Getting Started
+
+# Other Help (Non-stable)
 ## [BETA] Setting up Docker Development
 We currently use Docker to provide portable build environments. You can pull the latest image to test by using:
 `docker pull connortbot/caitlyn-mcrt:latest`
