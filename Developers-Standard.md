@@ -10,6 +10,13 @@ Welcome to the Developer's Standard page for the Caitlyn Renderer. Here, we plac
 **If you are an existing developer,** you can check the below sections about docker development and local building. Furthermore, consult the linked page titled 'Contribution Best Practices'.
 
 # Getting Started
+To get started with development, we recommend that you read through Peter Shirley's Book 1, which is linked in the `README.md`. It's a short read, and it covers all the basic concepts of what raytracing is, and the basic structure of how Caitlyn's code works. If you have any questions, don't hesitate to reach out!
+Pull a stable version of the main branch and play around with it until you feel like you have a basic understanding of everything. 
+After that, we recommend that you check out any of the following to get started:
+- Any open branches (each dedicated to a certain feature you can help with)
+- Open THREADS (under the Issues)
+- Helping check code for open pull requests.
+
 
 # Other Help (Non-stable)
 ## [BETA] Setting up Docker Development
