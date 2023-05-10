@@ -10,12 +10,55 @@ Welcome to the Developer's Standard page for the Caitlyn Renderer. Here, we plac
 **If you are an existing developer,** you can check the below sections about docker development and local building. Furthermore, consult the linked page titled 'Contribution Best Practices'.
 
 # Getting Started
+### Quick Setup
+We highly recommend that you download these:
+- Docker Desktop
+- VSCode
+- Github Desktop
+- MSYS2 (Windows)
+- A `.ppm` image viewer. (Mac has it built-in. Otherwise, you can also just use an online viewer)
+
+**Docker Desktop** is used for cloning portable images and build environments. We use this for consistent, quick, and easy compilation.
+
+**VSCode** is our preferred IDE, especially because it has built in extensions for basically everything.
+
+**Github Desktop** makes `git` easy. It provides a easy and simple UI for pulling, cloning, pushing, staging, and committing everything you would need to do. If not, you can always get started with `git clone https://github.com/Astro-Monkeys/caitlyn`.
+
+**MSYS2** is a collection of tools/libraries for Windows, including basic compilers for C and C++ (g++, clang, etc.) Although development eventually will continue on Docker imaging, it is still useful and required for local compilation.
+
+1. Clone the `main` branch either via Github Desktop or `git clone`.
+2. Inside `main.cc`, there's a line of code you can put in your terminal that looks like `g++ .......`. If you have compilers installed correctly, it should create an executable called `renderer.exe`.
+3. In Command Prompt, `cd` into your repository folder and run `./renderer >> image.ppm`. Wait for it to finish rendering, and open the .ppm. There's your first render!
+4. Look into `main.cc` and the `int main()` function. You can see that we set up a "scene" with a few lines of code that may look like the following:
+
+```
+// int main()
+auto world = random_scene();
+```
+
+```
+// random_scene()
+hittable_list world;
+
+auto ground_material = make_shared<lambertian>(color(0.5, 0.5, 0.5));
+world.add(make_shared<sphere>(point3(0,-1000,0), 1000, ground_material));
+...
+```
+5. Feel free to experiment with new scenes! Take this time, if you feel like you need to, to speedread Peter Shirley's book if there's code you do not understand.
+Please don't feel intimidated! This stuff isn't that complicated as long as you take the time to read and understand the books and code.
+6. Once you feel comfortable with the code in the `main` branch, check out the "What Now?" section.
+
+### What Now?
 To get started with development, we recommend that you read through Peter Shirley's Book 1, which is linked in the `README.md`. It's a short read, and it covers all the basic concepts of what raytracing is, and the basic structure of how Caitlyn's code works. If you have any questions, don't hesitate to reach out!
 Pull a stable version of the main branch and play around with it until you feel like you have a basic understanding of everything. 
 After that, we recommend that you check out any of the following to get started:
 - Any open branches (each dedicated to a certain feature you can help with)
 - Open THREADS (under the Issues)
 - Helping check code for open pull requests.
+
+
+
+
 
 
 # Other Help (Non-stable)
