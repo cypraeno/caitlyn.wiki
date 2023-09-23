@@ -16,4 +16,17 @@ This will push any changes you've made to a NEW image called latest. (and will d
 
 ### Step 2: Pushing changes to GitHub
 Since you will be pushing changes through HTTPS, GitHub will require a fine-grained key.
-You can get this using 
+You can get this from **Settings > Developer Settings > Personal Access Tokens > Fine-Grained Tokens**. Ensure that the key you generated is under the "cypraeno" resource ownership. Ensure that you have added all the necessary permissions.
+
+`git add .`
+`git commit -m "commit_comment"`
+`git push origin BRANCH_NAME`
+
+You will be prompted with a username and password. Put your normal username and the key generated from the fine-grained personal access token.
+
+And you have successfully pushed your changes!
+
+
+
+NOTES:
+- It may not be possible to grant cypraeno fine grained access tokens for anyone other than connortbot, because that is the only Admin on the repo. Otherwise, it's possible that it will work for just connortbot and haenlonns, since they are team admins. 
