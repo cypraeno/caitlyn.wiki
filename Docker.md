@@ -2,6 +2,11 @@
 
 ## Seting up Docker
 
+First go to https://hub.docker.com/ and make an account, next send your username to the discord where connor will add you to the docker repo.
+Once given access to the repo log in to your docker account, click on your username and then my profile which is on the top right of the navbar; once there go to the contributed tab and you will see the repo that you have been invited to join, click on it and copy the docker pull command that you see, you will need that command for later.
+
+Next download docker dekstop from here: https://www.docker.com/products/docker-desktop/
+Also download the docker vs code extensions called, dev containers and docker.
 
 ## Making Code Changes
 Please refer to this guide for pushing changes during Docker development!
