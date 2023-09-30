@@ -33,6 +33,8 @@ You will be prompted with a username and password. Put your normal username and 
 And you have successfully pushed your changes!
 
 
+##Docker Tags
+Whenever you start working on a project within a branch, create a unique docker tag for yourself. For example, on the CUDA branch make a CUDA-main on docker and then for your own work also make a CUDA-YourName and then connect it to CUDA-main such that all your commits will be committed to CUDA-main. Be careful of merge conflicts if multiple people are working on the same main branch, so work on different files.
 
 NOTES:
 - It may not be possible to grant cypraeno fine grained access tokens for anyone other than connortbot, because that is the only Admin on the repo. Otherwise, it's possible that it will work for just connortbot and haenlonns, since they are team admins. 
