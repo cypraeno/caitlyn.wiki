@@ -12,6 +12,7 @@ Also download the docker vs code extensions called, dev containers and docker.
 Please refer to this guide for pushing changes during Docker development!
 
 ### Step 1: Push changes to image
+`docker pull connortbot/caitlyn-mcrt`
 After making your code changes and testing them well with compiled tests, you can push it to the the new image if you want other people to work on it. Docker images are meant for universal testing.
 ```
 docker commit d6ab53182febb27ace1692f6dd138182b4d49df556b094e5df8f657be3dab227 connortbot/caitlyn-mcrt:latest
