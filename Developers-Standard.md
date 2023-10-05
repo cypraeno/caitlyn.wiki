@@ -24,7 +24,7 @@ We highly recommend that you download these:
 
 **Github Desktop** makes `git` easy. It provides a easy and simple UI for pulling, cloning, pushing, staging, and committing everything you would need to do. If not, you can always get started with `git clone https://github.com/Astro-Monkeys/caitlyn`.
 
-**MSYS2** is a collection of tools/libraries for Windows, including basic compilers for C and C++ (g++, clang, etc.) Although development eventually will continue on Docker imaging, it is still useful and required for local compilation.
+**MSYS2** is a collection of tools/libraries for Windows, including basic compilers for C and C++ (g++, clang, etc.) Although development eventually will continue on Docker imaging, it is still useful if you wish to try local compilation.
 
 1. Clone the `main` branch either via Github Desktop or `git clone`.
 2. Inside `main.cc`, there's a line of code you can put in your terminal that looks like `g++ .......`. If you have compilers installed correctly, it should create an executable called `renderer.exe`.
