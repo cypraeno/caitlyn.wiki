@@ -28,6 +28,7 @@ The **latest** branch is the most updated version in active testing. On our Rend
 This will run a container copy of the image, allowing you to edit files and code "locally". Most images already have CMake setup fully to allow quick compilation.
 
 ## Making Code Changes
+BEFORE YOU MAKE ANY CHANGES, RUN `git pull` on your branch.
 Once you've made valuable changes, here is the next process. On our RenderTeam, we have a testing phase and a review phase.
 If your changes are ready, push your changes to the `BRANCH_NAME-latest` tag. There, the team can enter the testing phase on everyone's final product.
 After this is tested, it can then be pushed to the github corresponding branch and enter review phase. 
