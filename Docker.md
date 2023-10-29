@@ -10,7 +10,7 @@ Also download the Docker VSCode extensions called, dev containers and docker.
 
 ## Environment Setup
 To ensure that you're working on our repository, run:
-`docker pull connortbot/caitlyn-mcrt`
+`docker pull -a connortbot/caitlyn-mcrt`
 
 We personally use the Docker extension on VSCode, as that opens a separate window allowing us to see all active containers, images, and repositories. However, you can also just use your OS terminal or the Docker app.
 
